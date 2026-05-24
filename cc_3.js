@@ -6,3 +6,6 @@ let customers = [
 
 customers.push({ name: "Jake", email: "jake@example.com", purchases: [ "book", "pencil", "paper" ] });
 customers.shift();
+
+customers[0].email = "bobnew@example.com";
+customers[1].purchases.push("pencil");
